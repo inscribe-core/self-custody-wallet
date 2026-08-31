@@ -1,4 +1,4 @@
-# 4th Pillar Self Custody Wallet
+# Orixium Self Custody Wallet
 
 > A self-custody wallet engineered for uncompromising security and lightning-fast trading.
 
@@ -10,7 +10,7 @@
 
 ## Overview
 
-4th Pillar Wallet is a non-custodial crypto wallet built for traders who demand both ironclad security and execution speed. Your keys never leave your device, and your trades never wait in line. Designed from the ground up for active on-chain traders, 4th Pillar combines hardware-grade key management with a high-performance trading engine optimized for sub-second order routing.
+Orixium Wallet is a non-custodial crypto wallet built for traders who demand both ironclad security and execution speed. Your keys never leave your device, and your trades never wait in line. Designed from the ground up for active on-chain traders, Orixium combines hardware-grade key management with a high-performance trading engine optimized for sub-second order routing.
 
 **You own your keys. You own your trades. No middlemen, no custodians, no compromises.**
 
@@ -19,7 +19,7 @@
 ## Key Features
 
 ### 🔐 Security First
-- **True self-custody** — Private keys are generated and stored locally; 4th Pillar servers never see them
+- **True self-custody** — Private keys are generated and stored locally; Orixium servers never see them
 - **Hardware wallet support** — Native integration with Ledger, Trezor, and other major hardware devices
 - **Encrypted local storage** — AES-256 encryption with a user-defined passphrase
 - **Biometric unlock** — Face ID, Touch ID, and Android biometric authentication
@@ -53,10 +53,10 @@
 
 ### Desktop (macOS, Windows, Linux)
 
-Download the latest release from [4th Pillar.io/download](https://4th Pillar.io/download), or build from source:
+Download the latest release from [Orixium.io/download](https://Orixium.io/download), or build from source:
 
 ```bash
-git clone https://github.com/4th Pillar/NART-wallet.git
+git clone https://github.com/Orixium/NART-wallet.git
 cd NART-wallet
 npm install
 npm run build
@@ -65,7 +65,7 @@ npm start
 
 ### Mobile
 - [iOS App Store](https://apps.apple.com/app/NART-finance)
-- [Google Play](https://play.google.com/store/apps/details?id=io.4th Pillar)
+- [Google Play](https://play.google.com/store/apps/details?id=io.Orixium)
 
 ### Browser Extension
 - [Chrome Web Store](https://chrome.google.com/webstore)
@@ -75,9 +75,9 @@ npm start
 
 ## Quick Start
 
-1. **Install** 4th Pillar on your platform of choice.
+1. **Install** Orixium on your platform of choice.
 2. **Create a wallet** or import an existing one using a seed phrase or hardware device.
-3. **Back up your seed phrase** — write it down and store it offline. 4th Pillar cannot recover it for you.
+3. **Back up your seed phrase** — write it down and store it offline. Orixium cannot recover it for you.
 4. **Fund your wallet** by sending crypto to your address or bridging from another chain.
 5. **Start trading** — connect to any dApp or use the built-in swap interface.
 
@@ -85,7 +85,7 @@ npm start
 
 ## Architecture
 
-4th Pillar is built on a modular, security-focused architecture:
+Orixium is built on a modular, security-focused architecture:
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -108,14 +108,14 @@ npm start
 
 ## Security
 
-Security is the foundation of 4th Pillar, not an afterthought.
+Security is the foundation of Orixium, not an afterthought.
 
 - **Audits** — Audited by leading security firms; full reports available in [`/audits`](./audits)
 - **Bug bounty** — Up to $250,000 for critical vulnerabilities. See [SECURITY.md](./SECURITY.md)
 - **Reproducible builds** — Verify that the binary you run matches the public source code
 - **No telemetry by default** — Opt-in only, never tied to wallet addresses
 
-If you discover a security vulnerability, please email **security@4th Pillar.io** rather than opening a public issue.
+If you discover a security vulnerability, please email **security@Orixium.io** rather than opening a public issue.
 
 ---
 
@@ -150,23 +150,23 @@ npm run dev
 
 ## License
 
-4th Pillar is released under the [MIT License](./LICENSE).
+Orixium is released under the [MIT License](./LICENSE).
 
 ---
 
 ## Disclaimer
 
-4th Pillar is non-custodial software. You are solely responsible for the security of your seed phrase and private keys. Lost keys cannot be recovered. Cryptocurrency trading involves substantial risk; never trade more than you can afford to lose. 4th Pillar is provided "as is" without warranty of any kind.
+Orixium is non-custodial software. You are solely responsible for the security of your seed phrase and private keys. Lost keys cannot be recovered. Cryptocurrency trading involves substantial risk; never trade more than you can afford to lose. Orixium is provided "as is" without warranty of any kind.
 
 ---
 
 ## Links
 
-- 🌐 Website: [4th Pillar.io](https://4th Pillar.io)
-- 📖 Docs: [docs.4th Pillar.io](https://docs.4th Pillar.io)
-- 🐦 Twitter: [@4th Pillar](https://twitter.com/4th Pillar)
-- 💬 Discord: [discord.gg/4th Pillar](https://discord.gg/4th Pillar)
-- 📧 Contact: hello@4th Pillar.io
+- 🌐 Website: [Orixium.io](https://Orixium.io)
+- 📖 Docs: [docs.Orixium.io](https://docs.Orixium.io)
+- 🐦 Twitter: [@Orixium](https://twitter.com/Orixium)
+- 💬 Discord: [discord.gg/Orixium](https://discord.gg/Orixium)
+- 📧 Contact: hello@Orixium.io
 
 ---
 
